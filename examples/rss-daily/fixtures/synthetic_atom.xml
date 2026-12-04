@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic offline fixture; no customer or account data. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Synthetic Atom fixture</title>
+  <entry>
+    <title>Atom first entry</title>
+    <link rel="alternate" href="https://example.test/atom/1" />
+    <published>2026-12-02T11:00:00Z</published>
+  </entry>
+  <entry>
+    <title>Atom entry without a date</title>
+    <link href="https://example.test/atom/2" />
+  </entry>
+</feed>

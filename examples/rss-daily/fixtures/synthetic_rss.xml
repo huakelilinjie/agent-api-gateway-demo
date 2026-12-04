@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic offline fixture; no customer or account data. -->
+<rss version="2.0">
+  <channel>
+    <title>Synthetic RSS fixture</title>
+    <item>
+      <title>RSS first item</title>
+      <link>https://example.test/rss/1</link>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>RSS item without a date</title>
+      <link>https://example.test/rss/2</link>
+    </item>
+  </channel>
+</rss>
